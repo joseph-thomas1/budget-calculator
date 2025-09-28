@@ -1,0 +1,71 @@
+body {
+  background-image: url(https://www.expenseout.com/wp-content/uploads/2022/12/Why-does-your-startup-need-an-expense-management-solution-scaled.jpg);
+  min-height: 100vh;
+  background-size: cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Auth Cards */
+.auth-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 40px;
+  max-width: 400px;
+  width: 100%;
+  margin: auto;
+  margin-top: 10%;
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.auth-card h2 {
+  font-weight: bold;
+  color: #2575fc;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.auth-card p {
+  text-align: center;
+  color: #6c757d;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.form-control {
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.btn-primary {
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  border: none;
+}
+
+.alt-link {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #2575fc;
+  text-decoration: none;
+}
+
+.alt-link:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
